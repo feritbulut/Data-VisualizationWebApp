@@ -3,6 +3,8 @@
 #### Video Demo: https://www.youtube.com/watch?v=JEipfI2nQZI
 
 ---
+<img width="1891" height="1021" alt="Ekran görüntüsü 2025-08-14 155458" src="https://github.com/user-attachments/assets/42e5c23b-81be-4aad-b9a1-7fc7c10cae1c" />
+<img width="1909" height="1033" alt="Ekran görüntüsü 2025-08-14 155539" src="https://github.com/user-attachments/assets/3e46484a-9618-4939-968e-79adeba21b0f" />
 
 ## 📌 Description
 
